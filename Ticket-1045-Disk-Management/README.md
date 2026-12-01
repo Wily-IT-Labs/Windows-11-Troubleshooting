@@ -35,7 +35,7 @@ Disk Management detected the disk as unknown and not initialized.
 
 The disk was initialized using the GPT partition style.
 
-![Disk initialization](Disk%20Management/01-disk-not-initialized.png)
+![Disk Not Initialized](screenshots/01-disk-not-initialized.png)
 
 **Step 2 — Configure and verify the storage volume**
 
@@ -43,7 +43,7 @@ A new simple volume was created, formatted with NTFS, assigned drive letter E:, 
 
 Disk Management confirmed that the volume was online and healthy.
 
-![Healthy NTFS volume](Disk%20Management/02-disk-initialized-healthy.png)
+![Disk Initialized and Healthy](screenshots/02-disk-initialized-healthy.png)
 
 **Step 3 — Simulate a missing drive letter**
 
@@ -51,7 +51,7 @@ The E: drive letter was removed to reproduce a common support incident in which 
 
 The partition remained present and healthy in Disk Management.
 
-![Missing drive letter](Disk%20Management/03-drive-letter-missing.png)
+![Drive Letter Missing](screenshots/03-drive-letter-missing.png)
 
 **Step 4 — Diagnose the issue**
 
@@ -59,7 +59,7 @@ The technician opened Disk Management using `diskmgmt.msc`, located the secondar
 
 The **Change Drive Letter and Paths** option was used to address the missing drive letter.
 
-![Drive letter troubleshooting](Disk%20Management/04-drive-letter-troubleshooting.png)
+![Drive Letter Troubleshooting](screenshots/04-drive-letter-troubleshooting.png)
 
 **Step 5 — Restore and verify access**
 
@@ -67,7 +67,7 @@ Drive letter E: was reassigned to the existing NTFS volume.
 
 The final verification confirmed that the volume was online, healthy, and accessible again without recreating or formatting the partition.
 
-![Restored E drive](Disk%20Management/05-drive-letter-restored.png)
+![Drive Letter Restored](screenshots/05-drive-letter-restored.png)
 
 ### Root Cause
 
