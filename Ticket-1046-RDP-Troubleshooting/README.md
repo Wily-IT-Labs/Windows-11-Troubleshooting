@@ -38,7 +38,7 @@ The initial investigation revealed that incoming Remote Desktop connections were
 
 This configuration prevented the workstation from accepting RDP connections.
 
-![Remote Desktop Disabled](./01-rdp-disabled.png)
+![RDP Disabled](screenshots/01-rdp-disabled.png)
 
 **Finding:** Remote Desktop was disabled on PC01.
 
@@ -56,7 +56,7 @@ The technician attempted to connect to PC01 using its IP address:
 
 Windows displayed an error indicating that Remote Desktop could not connect to the remote computer.
 
-![RDP Connection Failed](./02-rdp-connection-failed.png)
+![RDP Connection Failed](screenshots/02-rdp-connection-failed.png)
 
 **Finding:** The RDP connection failed even though the computers were connected to the same virtual network.
 
@@ -81,7 +81,7 @@ However, the failed TCP test indicated that a connection to port 3389 could not 
 
 Combined with the initial Remote Desktop configuration, this supported the diagnosis that RDP was disabled on the destination workstation.
 
-![RDP Port 3389 Failed](./03-rdp-port-3389-failed.png)
+![RDP Port 3389 Failed](screenshots/03-rdp-port-3389-failed.png)
 
 **Finding:** Network reachability was available, but the RDP service was not accepting connections.
 
@@ -103,7 +103,7 @@ The following configuration was applied:
 
 Network Level Authentication provides an additional authentication requirement before establishing a full remote desktop session.
 
-![Remote Desktop Enabled](./04-rdp-enabled.png)
+![RDP Enabled](screenshots/04-rdp-enabled.png)
 
 **Action Taken:** Remote Desktop was successfully enabled on PC01.
 
@@ -123,7 +123,7 @@ After enabling Remote Desktop, the technician returned to DC01 and repeated the 
 
 This confirmed that DC01 could now establish a TCP connection to port 3389 on PC01.
 
-![RDP Port 3389 Success](./05-rdp-port-3389-success.png)
+![RDP Port 3389 Success](screenshots/05-rdp-port-3389-success.png)
 
 **Verification:** TCP port 3389 was reachable after the configuration change.
 
@@ -145,7 +145,7 @@ The technician authenticated using an authorized account and successfully access
 
 A certificate trust warning was reviewed in the isolated lab environment before continuing.
 
-![Successful RDP Connection](./06-rdp-connection-success.png)
+![RDP Connection Success](screenshots/06-rdp-connection-success.png)
 
 **Final Verification:** Remote Desktop access to PC01 was successfully restored.
 
