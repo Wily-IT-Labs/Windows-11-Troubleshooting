@@ -156,19 +156,18 @@ The ticket must not be marked Resolved until the relevant issue has been correct
 ## 10. Screenshots and Evidence
 
 ### 1. Event Viewer — Error 8198
-![Event Viewer Error 8198](event%20view/01-event-viewer-error-8198.png)
+![Event Viewer Error 8198](screenshots/01-event-viewer-error-8198.png)
 
 ### 2. Windows Licensing Details
-![Windows Licensing Details](event%20view/02-license-details.png)
+![License Details](screenshots/02-license-details.png)
 
 ### 3. PowerShell Activation Status
-![PowerShell Activation Status](event%20view/03-activation-status-powershell.png)
+![Activation Status PowerShell](screenshots/03-activation-status-powershell.png)
 
 ### 4. Windows Activation Error
-![Windows Activation Error](event%20view/04-windows-activation-error.png)
-
+![Windows Activation Error](screenshots/04-windows-activation-error.png)
 ### 5. Activation Troubleshooter Result
-![Activation Troubleshooter Failed](event%20view/05-activation-troubleshooter-failed.png)
+![Activation Troubleshooter Failed](screenshots/05-activation-troubleshooter-failed.png)
   
 
 ## 11. Technical Skills Demonstrated
