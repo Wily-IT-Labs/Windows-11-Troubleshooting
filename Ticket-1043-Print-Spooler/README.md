@@ -124,20 +124,19 @@ The absence of Event ID 7036 in the available System logs was observed but not e
 
 The Print Spooler service was manually stopped to simulate a printing-related service failure.
 
-![Print Spooler Stopped](print%20spooler/01-spooler-stopped.png)
+![Print Spooler Stopped](screenshots/01-spooler-stopped.png)
 
 ### 02 — PowerShell Service Diagnosis
 
 PowerShell was used to confirm that the Print Spooler service was stopped.
 
-![PowerShell Diagnosis](print%20spooler/02-spooler-powershell-diagnosis.png)
+![PowerShell Diagnosis](screenshots/02-spooler-powershell-diagnosis.png)
 
 ### 03 — Service Successfully Restored
 
 After executing `Start-Service -Name Spooler`, PowerShell confirmed that the service was Running with Automatic startup configuration.
 
-![Print Spooler Restored](print%20spooler/03-spooler-service-restored.png)
-
+![Print Spooler Restored](screenshots/03-spooler-service-restored.png)
 ## 7. Technical Skills Demonstrated
 
 - Windows 11 troubleshooting
